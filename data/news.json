@@ -1,6 +1,22 @@
 {
- "aggiornato": "2026-11-27T16:00:38Z",
+ "aggiornato": "2026-11-30T18:11:36Z",
  "voci": [
+  {
+   "titolo": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "fonte": "Google AI Blog",
+   "tipo": "ai",
+   "data": "2026-11-30T15:00:00Z",
+   "estratto": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
+   "titolo": "AEO content strategy: How we brief writers differently",
+   "url": "https://blog.hubspot.com/marketing/aeo-content-strategy",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-11-30T14:30:02Z",
+   "estratto": "An AEO content strategy is a plan for creating content that answer engines like ChatGPT and Google AI Overviews can find, understand, and easily cite. At HubSpot, our briefs now include section-by-section outlines, defined entities, and an answer-first structure, built from…"
+  },
   {
    "titolo": "How To Speak the Language of Your Top SEO Stakeholders — Whiteboard Friday",
    "url": "https://moz.com/blog/how-to-speak-stakeholder-language-whiteboard-friday",
@@ -464,22 +480,6 @@
    "tipo": "marketing",
    "data": "2026-11-17T14:28:14Z",
    "estratto": "It keeps our data-led articles up to date, builds and hosts our sites, runs our research, watches our competitors, and plans out our day from start to finish. We’re lucky enough to have lots of credits to use internally, so …"
-  },
-  {
-   "titolo": "How to track your brand's visibility in AI search [2026]",
-   "url": "https://blog.hubspot.com/marketing/brand-visibility-ai-search",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-11-17T13:50:04Z",
-   "estratto": "Marketers need to know how to track brand visibility in AI search because search has changed. AI-generated answers now show up earlier in the discovery journey, often before a traditional search result. In 2025, nearly a third of Gen Z consumers (31%) defaulted to chatbots or AI…"
-  },
-  {
-   "titolo": "How to Build an AI Workspace That Lets You Delegate Real Work",
-   "url": "https://www.socialmediaexaminer.com/how-to-build-an-ai-workspace-that-lets-you-delegate-real-work/",
-   "fonte": "Social Media Examiner",
-   "tipo": "marketing",
-   "data": "2026-11-17T11:00:00Z",
-   "estratto": "Tired of re-explaining your processes, templates, and preferences every time you open ChatGPT or Claude? Wondering how to set up an AI workspace that lets you delegate real work to AI and get the same reliable result every time? ​In this article, you’ll discover how to build an…"
   }
  ]
 }
