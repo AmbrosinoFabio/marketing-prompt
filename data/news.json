@@ -1,6 +1,70 @@
 {
- "aggiornato": "2026-11-30T18:11:36Z",
+ "aggiornato": "2026-12-02T01:01:47Z",
  "voci": [
+  {
+   "titolo": "Ask Family Link makes managing parental controls easier",
+   "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-01T17:00:00Z",
+   "estratto": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking."
+  },
+  {
+   "titolo": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-01T16:30:00Z",
+   "estratto": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+  },
+  {
+   "titolo": "The best way I use AI as a writer isn’t to write: My year of testing AI-assisted fact-checking",
+   "url": "https://blog.hubspot.com/marketing/ai-fact-checking-for-writers",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-01T13:30:02Z",
+   "estratto": "That generative AI hallucinates is both a common criticism among AI skeptics and a constant concern for me as a writer and pedant. But equally vexing is my own propensity for making mistakes. I get tired and distracted, squeezed by impending deadlines. I stare at drafts for so…"
+  },
+  {
+   "titolo": "How to Build an AI Brain: Never Re-Explain, Repeat, or Re-Upload Again",
+   "url": "https://www.socialmediaexaminer.com/how-to-build-an-ai-brain-never-re-explain-repeat-or-re-upload-again/",
+   "fonte": "Social Media Examiner",
+   "tipo": "marketing",
+   "data": "2026-12-01T11:00:00Z",
+   "estratto": "Tired of re-explaining your business to Claude or ChatGPT every time you start a new chat? Wondering how to build a central AI knowledge base that your team, your skills, and any AI tool can use? In this article, you’ll discover how to build an AI business brain with Claude in…"
+  },
+  {
+   "titolo": "Reels Edits, TikTok Conversion Features, and Industry News",
+   "url": "https://www.socialmediaexaminer.com/reels-edits-tiktok-conversion-features-and-industry-news/",
+   "fonte": "Social Media Examiner",
+   "tipo": "marketing",
+   "data": "2026-12-01T10:30:00Z",
+   "estratto": "Cyber Week: save $800 on All-Access tickets to Social Media Marketing World, and get 90 days of AI training free. Ends Friday. Save $800 on tickets Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into…"
+  },
+  {
+   "titolo": "How to Build a Topic Cannibalization Checker With Claude + Moz API [Free skill.md included]",
+   "url": "https://moz.com/blog/build-topic-cannibalization-checker",
+   "fonte": "Moz Blog",
+   "tipo": "marketing",
+   "data": "2026-12-01T08:00:00Z",
+   "estratto": "Are your pages competing for traffic without showing up in keyword reports? Build a topic-cannibalization checker using Claude and the Moz API to identify hidden overlap."
+  },
+  {
+   "titolo": "What this year’s Black Friday trends say about how people shop",
+   "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-11-30T19:00:00Z",
+   "estratto": "This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts."
+  },
+  {
+   "titolo": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-11-30T17:00:00Z",
+   "estratto": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+  },
   {
    "titolo": "We're rolling out a new model training control for Search Services History.",
    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
@@ -16,6 +80,30 @@
    "tipo": "marketing",
    "data": "2026-11-30T14:30:02Z",
    "estratto": "An AEO content strategy is a plan for creating content that answer engines like ChatGPT and Google AI Overviews can find, understand, and easily cite. At HubSpot, our briefs now include section-by-section outlines, defined entities, and an answer-first structure, built from…"
+  },
+  {
+   "titolo": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-11-30T08:00:00Z",
+   "estratto": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+  },
+  {
+   "titolo": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-11-30T00:00:00Z",
+   "estratto": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+  },
+  {
+   "titolo": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-11-30T00:00:00Z",
+   "estratto": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
   },
   {
    "titolo": "How To Speak the Language of Your Top SEO Stakeholders — Whiteboard Friday",
@@ -172,7 +260,7 @@
   {
    "titolo": "A more tailored Google Search that’s uniquely yours",
    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "fonte": "Google Gemini",
+   "fonte": "Google AI Blog",
    "tipo": "ai",
    "data": "2026-11-23T17:00:00Z",
    "estratto": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
@@ -392,94 +480,6 @@
    "tipo": "marketing",
    "data": "2026-11-18T14:38:24Z",
    "estratto": "Directories, review sites and big publishers often own page one, and it’s unlikely you’ll be able to outrank them any time soon. But you can get your brand onto the pages that do rank. That’s barnacle SEO, a tactic named …"
-  },
-  {
-   "titolo": "4 Reasons to Read DISCOVERABLE by Tim Soulo",
-   "url": "https://ahrefs.com/blog/discoverable-book-review/",
-   "fonte": "Ahrefs Blog",
-   "tipo": "marketing",
-   "data": "2026-11-18T10:11:58Z",
-   "estratto": "I won’t insult you by pretending this is an unbiased review. Let’s own it: I work at Ahrefs! Tim is my boss! I helped edit the book! But I will share my honest take on what you, dear reader, stand …"
-  },
-  {
-   "titolo": "The Silent Consensus",
-   "url": "https://openai.com/index/the-silent-consensus",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-18T10:00:00Z",
-   "estratto": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
-  },
-  {
-   "titolo": "Research acceleration: The jagged frontier",
-   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-18T08:00:00Z",
-   "estratto": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
-  },
-  {
-   "titolo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-   "url": "https://openai.com/business/customer-stories/sumitomo-life",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-18T08:00:00Z",
-   "estratto": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption."
-  },
-  {
-   "titolo": "Inside the Codex sandbox",
-   "url": "https://openai.com/index/inside-the-codex-sandbox",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-18T08:00:00Z",
-   "estratto": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows."
-  },
-  {
-   "titolo": "Managing frontier AI risk: From training to deployment",
-   "url": "https://openai.com/index/managing-frontier-ai-risk",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-18T06:00:00Z",
-   "estratto": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
-  },
-  {
-   "titolo": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-18T00:00:00Z",
-   "estratto": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
-  },
-  {
-   "titolo": "See what 5 builders are making with Gemini 4 Carbon",
-   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-11-17T21:00:00Z",
-   "estratto": "See what 5 builders are making with Gemini 4 Carbon."
-  },
-  {
-   "titolo": "Introducing GPT-6.2 Astra and Sol",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-17T17:45:00Z",
-   "estratto": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
-  },
-  {
-   "titolo": "Put Gemini to work for you",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-11-17T17:00:00Z",
-   "estratto": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf."
-  },
-  {
-   "titolo": "Letaido Review: 10+ Jobs Our Marketing Team Hands to It Every Week",
-   "url": "https://ahrefs.com/blog/letaido-review/",
-   "fonte": "Ahrefs Blog",
-   "tipo": "marketing",
-   "data": "2026-11-17T14:28:14Z",
-   "estratto": "It keeps our data-led articles up to date, builds and hosts our sites, runs our research, watches our competitors, and plans out our day from start to finish. We’re lucky enough to have lots of credits to use internally, so …"
   }
  ]
 }
