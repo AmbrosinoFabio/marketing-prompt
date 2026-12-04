@@ -1,6 +1,102 @@
 {
- "aggiornato": "2026-12-03T06:06:35Z",
+ "aggiornato": "2026-12-04T14:14:42Z",
  "voci": [
+  {
+   "titolo": "CRM with email automation for movers, explained",
+   "url": "https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-04T13:30:02Z",
+   "estratto": "A CRM with email automation for a moving company records quote requests, tracks potential jobs, and sends emails when a contact or deal meets predefined conditions. It can acknowledge inquiries, follow up after estimates, remind booked customers how to prepare, and request…"
+  },
+  {
+   "titolo": "How to find keywords in Google Analytics 4 (GA4 guide)",
+   "url": "https://blog.hubspot.com/marketing/find-keywords-google-analytics",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-04T13:30:01Z",
+   "estratto": "Google Analytics 4 (GA4) doesn’t show the organic search queries people type into Google on its own. To find those keywords in Google Analytics, connect a verified Google Search Console property to a GA4 web data stream, then publish the Search Console report collection in GA4."
+  },
+  {
+   "titolo": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "fonte": "Google AI Blog",
+   "tipo": "ai",
+   "data": "2026-12-03T18:00:00Z",
+   "estratto": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+  },
+  {
+   "titolo": "The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-03T17:00:00Z",
+   "estratto": "Here are Google’s latest AI updates from November 2026"
+  },
+  {
+   "titolo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-03T14:00:00Z",
+   "estratto": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+  },
+  {
+   "titolo": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-03T14:00:00Z",
+   "estratto": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+  },
+  {
+   "titolo": "How to improve brand visibility in AI search: 8 data-backed content changes to try",
+   "url": "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-03T13:30:02Z",
+   "estratto": "So, you did the SEO work. Your pages rank in Google. Your traffic report looks good. Then a prospect turns to AI, and your brand is nowhere to be found. I’ve been there, and it feels like a big digital slap in the face."
+  },
+  {
+   "titolo": "How to install and use Claude Skills right away [2026]",
+   "url": "https://blog.hubspot.com/marketing/use-claude-skills",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-03T13:30:01Z",
+   "estratto": "Ever had too much to do, and someone did exactly what you needed help with without being asked? That proactive experience is what Claude Skills can deliver."
+  },
+  {
+   "titolo": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-03T12:00:00Z",
+   "estratto": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+   "titolo": "How to Grow Your Business With $5-a-Day Facebook and Instagram Ads",
+   "url": "https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/",
+   "fonte": "Social Media Examiner",
+   "tipo": "marketing",
+   "data": "2026-12-03T11:00:00Z",
+   "estratto": "Wondering how to run Facebook and Instagram ads on a small budget without hiring an expensive agency? Want a simple $5-a-day video ad strategy that turns viewers into customers? In this article, you’ll discover how to use $5-a-day Facebook and Instagram video ads to build an…"
+  },
+  {
+   "titolo": "AI Skills Management, Grok Bot Chief of Staff Agents, and Industry News",
+   "url": "https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/",
+   "fonte": "Social Media Examiner",
+   "tipo": "marketing",
+   "data": "2026-12-03T10:30:00Z",
+   "estratto": "Ends tomorrow: AI Business World tickets come with 90 days of AI Business Society free, plus $300 off. Claim my bonus. Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you won’t want to…"
+  },
+  {
+   "titolo": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-03T08:00:00Z",
+   "estratto": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+  },
   {
    "titolo": "The demand for frontier intelligence",
    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -140,7 +236,7 @@
   {
    "titolo": "How agents are reshaping software engineering",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "fonte": "Google Gemini",
+   "fonte": "Google AI Blog",
    "tipo": "ai",
    "data": "2026-11-30T17:00:00Z",
    "estratto": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
@@ -384,102 +480,6 @@
    "tipo": "ai",
    "data": "2026-11-20T22:16:45Z",
    "estratto": ""
-  },
-  {
-   "titolo": "Get your year-end tasks done with new Connected Apps.",
-   "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-11-20T18:00:00Z",
-   "estratto": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026."
-  },
-  {
-   "titolo": "AI search volatility: What it means for your traffic",
-   "url": "https://blog.hubspot.com/marketing/ai-search-volatility",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-11-20T13:30:06Z",
-   "estratto": "For SEO managers, volatility is nothing new (Google has been hitting us with algorithm update surprises for years). But AI search volatility adds a new layer of complexity. Plenty of teams have a stake in those swings: In HubSpot’s State of AEO report , 58% of marketers said…"
-  },
-  {
-   "titolo": "Combatting adversarial distillation",
-   "url": "https://openai.com/index/combatting-adversarial-distillation",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-20T10:00:00Z",
-   "estratto": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
-  },
-  {
-   "titolo": "Create High-Impact Content Using Backward Design — Whiteboard Friday",
-   "url": "https://moz.com/blog/high-impact-content-using-backward-design-whiteboard-friday",
-   "fonte": "Moz Blog",
-   "tipo": "marketing",
-   "data": "2026-11-20T08:00:00Z",
-   "estratto": "Join Purna in this week’s episode of Whiteboard Friday as she reveals how to create high-impact content using backward design, a strategic approach that prioritizes measurement to achieve better marketing results."
-  },
-  {
-   "titolo": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "url": "https://openai.com/business/customer-stories/hebbia",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-20T00:00:00Z",
-   "estratto": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
-  },
-  {
-   "titolo": "Can AI help scientists identify promising drug candidates?",
-   "url": "https://openai.com/index/introducing-medchembench",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-11-20T00:00:00Z",
-   "estratto": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
-  },
-  {
-   "titolo": "ICYMI: Transfer your history from other AI apps into Gemini.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-11-19T20:30:00Z",
-   "estratto": "Transfer your chat history into Gemini. Import your ZIP files and AI summaries to continue conversations seamlessly. Get the details."
-  },
-  {
-   "titolo": "Introducing Tool Retrieval in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-11-19T18:00:00Z",
-   "estratto": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API."
-  },
-  {
-   "titolo": "Walter Isaacson on curiosity and creativity in the AI age.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-11-19T17:00:00Z",
-   "estratto": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
-  },
-  {
-   "titolo": "Let Gemini tackle repetitive chores on your Mac",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-11-19T17:00:00Z",
-   "estratto": "The Gemini app for Mac now has computer use to help you with repetitive tasks."
-  },
-  {
-   "titolo": "Claude Cowork skills: How they work and what to build",
-   "url": "https://blog.hubspot.com/marketing/claude-cowork-skills",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-11-19T13:30:03Z",
-   "estratto": "If you’ve yet to understand Claude Cowork skills, let me help you out: Claude Cowork is a mode that can access your desktop files and complete tasks for you. A skill is a set of instructions that tell Claude exactly how to perform a specific workflow. When combined, the two can…"
-  },
-  {
-   "titolo": "How to Create Authentic Short-Form Videos People Actually Watch",
-   "url": "https://www.socialmediaexaminer.com/how-to-create-authentic-short-form-videos-people-actually-watch/",
-   "fonte": "Social Media Examiner",
-   "tipo": "marketing",
-   "data": "2026-11-19T11:00:00Z",
-   "estratto": "Struggling to create short-form videos that people actually watch instead of scrolling past? Wondering how to script, film, and edit Instagram Reels and TikTok videos on your phone that feel authentic and grow your audience? ​In this article, you’ll discover a simple framework…"
   }
  ]
 }
