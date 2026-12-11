@@ -1,6 +1,62 @@
 {
- "aggiornato": "2026-12-10T21:53:51Z",
+ "aggiornato": "2026-12-11T22:47:44Z",
  "voci": [
+  {
+   "titolo": "Audio Understanding Diarization Cookbook (#3426)",
+   "url": "https://github.com/openai/openai-cookbook/commit/ce4dcf6eac535b1d6819aad8140dcba7ef0dbc98",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-11T19:16:07Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-11T19:00:00Z",
+   "estratto": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "titolo": "Add audio understanding cookbook for GPT-Live voice tuning (#3422)",
+   "url": "https://github.com/openai/openai-cookbook/commit/e4cde16e0bfa964b171f0691ea02600b8fbe62ef",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-11T18:50:36Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "14 of the top Nano Banana trends of 2026",
+   "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-11T17:00:00Z",
+   "estratto": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters."
+  },
+  {
+   "titolo": "What is query fan-out? A marketer's guide to how AI search picks sources",
+   "url": "https://blog.hubspot.com/marketing/query-fan-out",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-11T13:30:02Z",
+   "estratto": "Ask an AI tool to help you pick a standing desk, and it “thinks” and then delivers a list of options in what seems like a blink of an eye. But in reality, a lot is going on behind the scenes. Before it answers, AI tools quietly run a handful of searches of their own: prices…"
+  },
+  {
+   "titolo": "SMS marketing strategy: From consent to conversion [2026]",
+   "url": "https://blog.hubspot.com/marketing/sms-marketing-strategy",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-11T13:30:01Z",
+   "estratto": "Texts get read fast, which makes them easy to get wrong. A solid SMS marketing strategy starts with permission and ends with proof that the messages paid off. This guide walks through each step, from consent to conversion, and shows where HubSpot Marketing Hub SMS fits along the…"
+  },
+  {
+   "titolo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-11T00:00:00Z",
+   "estratto": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+  },
   {
    "titolo": "Get more done in Chrome with 3 updates to skills",
    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
@@ -424,62 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-03T14:00:00Z",
    "estratto": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
-  },
-  {
-   "titolo": "How to improve brand visibility in AI search: 8 data-backed content changes to try",
-   "url": "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-03T13:30:02Z",
-   "estratto": "So, you did the SEO work. Your pages rank in Google. Your traffic report looks good. Then a prospect turns to AI, and your brand is nowhere to be found. I’ve been there, and it feels like a big digital slap in the face."
-  },
-  {
-   "titolo": "How to install and use Claude Skills right away [2026]",
-   "url": "https://blog.hubspot.com/marketing/use-claude-skills",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-03T13:30:01Z",
-   "estratto": "Ever had too much to do, and someone did exactly what you needed help with without being asked? That proactive experience is what Claude Skills can deliver."
-  },
-  {
-   "titolo": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-03T12:00:00Z",
-   "estratto": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-  },
-  {
-   "titolo": "How to Grow Your Business With $5-a-Day Facebook and Instagram Ads",
-   "url": "https://www.socialmediaexaminer.com/how-to-grow-your-business-with-5-a-day-facebook-and-instagram-ads/",
-   "fonte": "Social Media Examiner",
-   "tipo": "marketing",
-   "data": "2026-12-03T11:00:00Z",
-   "estratto": "Wondering how to run Facebook and Instagram ads on a small budget without hiring an expensive agency? Want a simple $5-a-day video ad strategy that turns viewers into customers? In this article, you’ll discover how to use $5-a-day Facebook and Instagram video ads to build an…"
-  },
-  {
-   "titolo": "AI Skills Management, Grok Bot Chief of Staff Agents, and Industry News",
-   "url": "https://www.socialmediaexaminer.com/ai-skills-management-grok-bot-chief-of-staff-agents-and-industry-news/",
-   "fonte": "Social Media Examiner",
-   "tipo": "marketing",
-   "data": "2026-12-03T10:30:00Z",
-   "estratto": "Ends tomorrow: AI Business World tickets come with 90 days of AI Business Society free, plus $300 off. Claim my bonus. Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you won’t want to…"
-  },
-  {
-   "titolo": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-03T08:00:00Z",
-   "estratto": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
-  },
-  {
-   "titolo": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-02T20:00:00Z",
-   "estratto": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
   }
  ]
 }
