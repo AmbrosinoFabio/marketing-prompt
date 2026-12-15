@@ -1,6 +1,102 @@
 {
- "aggiornato": "2026-12-12T21:28:59Z",
+ "aggiornato": "2026-12-15T00:19:02Z",
  "voci": [
+  {
+   "titolo": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-14T20:00:00Z",
+   "estratto": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+  },
+  {
+   "titolo": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-14T18:00:00Z",
+   "estratto": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+  },
+  {
+   "titolo": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-14T18:00:00Z",
+   "estratto": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+  },
+  {
+   "titolo": "Meet the new Gemini agent, built to stay steps ahead",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-14T17:00:00Z",
+   "estratto": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries."
+  },
+  {
+   "titolo": "The biggest upgrade to Gemini Live yet",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-14T17:00:00Z",
+   "estratto": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent."
+  },
+  {
+   "titolo": "Grounding AI: What it is and why marketers should care",
+   "url": "https://blog.hubspot.com/marketing/grounding-ai",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-14T15:50:02Z",
+   "estratto": "Grounding AI connects a generative AI system to real, external information so that its answers are based on trusted, approved evidence."
+  },
+  {
+   "titolo": "How to create advanced marketing performance reports in HubSpot",
+   "url": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-14T15:35:01Z",
+   "estratto": "Leaders want to know what marketing contributes to pipeline and revenue, but much marketing reporting stops at clicks and opens. Marketers need advanced performance reporting to connect their work to deals, defend their budgets, and decide where to invest next."
+  },
+  {
+   "titolo": "How to measure ChatGPT ads before you scale budget",
+   "url": "https://blog.hubspot.com/marketing/chatgpt-ads-measurement",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-14T15:30:02Z",
+   "estratto": "ChatGPT ads measurement connects impressions, clicks, conversions, and business outcomes to help marketers determine whether campaigns justify additional spending. A reliable strategy combines OpenAI Ads Manager data with website activity and CRM records to evaluate what happens…"
+  },
+  {
+   "titolo": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-14T12:00:00Z",
+   "estratto": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+  },
+  {
+   "titolo": "Study: The Opportunity in AI Citations",
+   "url": "https://moz.com/blog/study-opportunity-ai-citations",
+   "fonte": "Moz Blog",
+   "tipo": "marketing",
+   "data": "2026-12-14T08:00:00Z",
+   "estratto": "Tom Capper analyses 10,000 prompts across ChatGPT, Gemini, and AI Mode to reveal who gets cited, why engines differ, and where your real AI visibility opportunities lie."
+  },
+  {
+   "titolo": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-14T00:00:00Z",
+   "estratto": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+  },
+  {
+   "titolo": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-14T00:00:00Z",
+   "estratto": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+  },
   {
    "titolo": "docs(audio): Publish the voice tuning notebook at the existing blog U…",
    "url": "https://github.com/openai/openai-cookbook/commit/70ddb44b10ae224e8ae03e4c8a046c41957a7462",
@@ -196,7 +292,7 @@
   {
    "titolo": "Try your Google AI Ultra plan in eligible coding agents",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "fonte": "Google Gemini",
+   "fonte": "Google AI Blog",
    "tipo": "ai",
    "data": "2026-12-09T22:30:00Z",
    "estratto": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
@@ -384,102 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-08T02:12:52Z",
    "estratto": ""
-  },
-  {
-   "titolo": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-07T18:00:00Z",
-   "estratto": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
-  },
-  {
-   "titolo": "AI agent integrations: How to connect, sync, and monitor",
-   "url": "https://blog.hubspot.com/marketing/ai-agent-integrations",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-07T16:00:02Z",
-   "estratto": "A growing number of businesses are integrating AI agents into their operations. In fact, McKinsey found that 40% of respondents at organizations with $1 billion in annual revenue are scaling AI agents, up from 27% a year earlier ."
-  },
-  {
-   "titolo": "Keywords vs. prompts: Why they measure different things",
-   "url": "https://blog.hubspot.com/marketing/keywords-vs-prompts",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-07T15:35:02Z",
-   "estratto": "In a 2025 Gartner survey of 365 U.S. consumers, 71% of respondents who changed their research habits because of generative AI also changed how they phrased search queries. Some used more specific terms, while others asked questions or used conversational language."
-  },
-  {
-   "titolo": "2027 SEO & AI Search Trends: Top Predictions from 19 Industry Experts",
-   "url": "https://moz.com/blog/2027-ai-seo-top-trends-predictions",
-   "fonte": "Moz Blog",
-   "tipo": "marketing",
-   "data": "2026-12-07T08:00:00Z",
-   "estratto": "Where should you focus your SEO efforts in 2027? 19 experts share their predictions and explain how to prepare for search changes in 2027."
-  },
-  {
-   "titolo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-05T09:00:00Z",
-   "estratto": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-  },
-  {
-   "titolo": "Expanding AI access for California’s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-04T16:00:00Z",
-   "estratto": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
-  },
-  {
-   "titolo": "CRM with email automation for movers, explained",
-   "url": "https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-04T13:30:02Z",
-   "estratto": "A CRM with email automation for a moving company records quote requests, tracks potential jobs, and sends emails when a contact or deal meets predefined conditions. It can acknowledge inquiries, follow up after estimates, remind booked customers how to prepare, and request…"
-  },
-  {
-   "titolo": "How to find keywords in Google Analytics 4 (GA4 guide)",
-   "url": "https://blog.hubspot.com/marketing/find-keywords-google-analytics",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-04T13:30:01Z",
-   "estratto": "Google Analytics 4 (GA4) doesn’t show the organic search queries people type into Google on its own. To find those keywords in Google Analytics, connect a verified Google Search Console property to a GA4 web data stream, then publish the Search Console report collection in GA4."
-  },
-  {
-   "titolo": "How to Be an Effective SEO Mentor — Whiteboard Friday",
-   "url": "https://moz.com/blog/how-to-be-an-effective-mentor-whiteboard-friday",
-   "fonte": "Moz Blog",
-   "tipo": "marketing",
-   "data": "2026-12-04T08:00:00Z",
-   "estratto": "When you're set up for success, being a mentor can be a rewarding experience for you and your mentee. Miracle’s in-depth framework presented in this week’s Whiteboard Friday covers considerations like building trust, setting boundaries, and the qualities that make a great mentor."
-  },
-  {
-   "titolo": "Sierra completes 3 months of work in 2 days with Codex",
-   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-04T00:00:00Z",
-   "estratto": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
-  },
-  {
-   "titolo": "Introducing mid-conversation instructions in the Gemini API",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-03T18:00:00Z",
-   "estratto": "Update system instructions and tools mid-conversation while preserving your prompt cache."
-  },
-  {
-   "titolo": "The latest AI news we announced in November 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-03T17:00:00Z",
-   "estratto": "Here are Google’s latest AI updates from November 2026"
   }
  ]
 }
