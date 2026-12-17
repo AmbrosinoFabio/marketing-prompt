@@ -1,7 +1,7 @@
 # Security policy
 
 Marketing Prompt is a static site (GitHub Pages) with no server, accounts or tracking.
-Saved prompts stay in the visitor's browser (localStorage).
+Saved prompts and remembered field values stay in the visitor's browser (localStorage).
 
 ## Reporting a vulnerability
 

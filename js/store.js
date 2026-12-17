@@ -37,6 +37,23 @@
     return "mio-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 7);
   }
 
+  var MAX_TAG = 10, MAX_TAG_LUNGO = 30; // tags per prompt, characters per tag
+
+  /** Cleans a list of tags: text only, one line, no "#", commas or invisible characters, no duplicates. */
+  function pulisciTag(x) {
+    var visti = Object.create(null), out = [];
+    (Array.isArray(x) ? x.slice(0, 100) : []).forEach(function (t) {
+      if (typeof t !== "string" || out.length >= MAX_TAG) return;
+      t = t.slice(0, 500).replace(MP.INVISIBILI, "").replace(/[\s,]+/g, " ").replace(/^[#\s]+/, "");
+      t = Array.from(t).slice(0, MAX_TAG_LUNGO).join("").trim(); // Array.from: never cuts an emoji in half
+      var k = MP.normalizza(t);
+      if (!t || visti[k]) return;
+      visti[k] = true;
+      out.push(t);
+    });
+    return out;
+  }
+
   /** Tiene solo i campi previsti e li riporta a stringhe: protegge dai file importati malformati. */
   function pulisci(p) {
     var s = function (v, max) { return String(v == null ? "" : v).slice(0, max); };
@@ -60,6 +77,7 @@
       testo: s(p.testo, 50000),
       note: s(p.note, 5000),
       variabili: variabili,
+      tag: pulisciTag(p.tag),
       preferito: !!p.preferito,
       origine: s(p.origine, 80),
       creato: data(p.creato),
@@ -67,9 +85,67 @@
     };
   }
 
+  // ---------- remembered field values (off until the user turns them on) ----------
+  // { attivo: bool, en: [[field, value], …], it: […] } — most recently used last.
+  // Separate lists per language: the same field has different names (audience / pubblico).
+  // Not part of the JSON backup, so they are never shared by mistake.
+  var CHIAVE_VALORI = "mp_valori";
+  var MAX_VALORI = 200, MAX_LUNGO = 200; // values per language, characters per value
+
+  function leggiCoppie(x) {
+    var visti = Object.create(null);
+    return (Array.isArray(x) ? x : []).filter(function (c) {
+      if (!Array.isArray(c) || typeof c[0] !== "string" || typeof c[1] !== "string") return false;
+      if (!/^[a-z][a-z0-9_]{0,39}$/.test(c[0]) || visti[c[0]] || !c[1].trim() || c[1].length > MAX_LUNGO) return false;
+      return (visti[c[0]] = true);
+    }).slice(-MAX_VALORI);
+  }
+  function leggiValori() {
+    var d = null;
+    try { d = JSON.parse(localStorage.getItem(CHIAVE_VALORI)); } catch (e) { /* blocked or damaged: start empty */ }
+    d = d && typeof d === "object" ? d : {};
+    return { attivo: d.attivo === true, en: leggiCoppie(d.en), it: leggiCoppie(d.it) };
+  }
+  function scriviValori(d) {
+    try { localStorage.setItem(CHIAVE_VALORI, JSON.stringify(d)); return true; }
+    catch (e) { MP.toast && MP.toast(MP.t("ui.saveFail")); return false; }
+  }
+
+  MP.ricordi = {
+    attivo: function () { return leggiValori().attivo; },
+    attiva: function (si) { var d = leggiValori(); d.attivo = !!si; return scriviValori(d); },
+    /** True if something is saved, in any language. */
+    presenti: function () { var d = leggiValori(); return !!(d.en.length || d.it.length); },
+    /** Saved values in the current language, as a map without prototype. */
+    leggi: function () {
+      var out = Object.create(null);
+      leggiValori()[MP.lingua].forEach(function (c) { out[c[0]] = c[1]; });
+      return out;
+    },
+    /** Saves { field: value }. Too long to be kept whole: not saved, and the old value goes. */
+    salva: function (valori) {
+      var d = leggiValori(), lista = d[MP.lingua], cambiato = false;
+      if (!d.attivo) return;
+      Object.keys(valori).forEach(function (n) {
+        var v = String(valori[n]).replace(MP.INVISIBILI, "").replace(/\s+/g, " ").trim();
+        if (!v || !/^[a-z][a-z0-9_]{0,39}$/.test(n)) return;
+        lista = lista.filter(function (c) { return c[0] !== n; });
+        if (v.length <= MAX_LUNGO) lista.push([n, v]);
+        cambiato = true;
+      });
+      if (!cambiato) return;
+      d[MP.lingua] = lista.slice(-MAX_VALORI);
+      scriviValori(d);
+    },
+    /** Deletes every saved value (both languages); the on/off choice stays. */
+    dimentica: function () { return scriviValori({ attivo: leggiValori().attivo, en: [], it: [] }); }
+  };
+
   MP.store = {
     disponibile: disponibile,
     tutti: leggiTutti,
+    pulisciTag: pulisciTag,
+    MAX_TAG: MAX_TAG,
 
     /** Saves a prompt. With soloPreferito (star toggle) the "edited" date is kept,
         so the list does not reorder just because a star changed. */
@@ -124,6 +200,8 @@
       arrivati.slice(0, MAX_IMPORT).forEach(function (grezzo) {
         if (!grezzo || typeof grezzo !== "object") return;
         var p = pulisci(grezzo);
+        // tags are already clean here: count what was removed from them, for the final message
+        (Array.isArray(grezzo.tag) ? grezzo.tag.slice(0, 100) : []).forEach(function (t) { if (typeof t === "string") visibile(t.slice(0, 500)); });
         p.titolo = visibile(p.titolo); p.testo = visibile(p.testo); p.note = visibile(p.note);
         p.variabili.forEach(function (v) { v.etichetta = visibile(v.etichetta); v.esempio = visibile(v.esempio); });
         // the link to a library prompt is set only by this site, never by a file

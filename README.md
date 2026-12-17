@@ -46,6 +46,9 @@ In that case start the small local server included (requires [Python](https://ww
 - The site online and the downloaded copy are separate "places": prompts saved in one are not
   visible in the other. Move them with export/import.
 
+- **Remember my values** (off by default) saves the short fields you fill in, in the same browser,
+  to fill them in again in other prompts. They are not included in the backup.
+
 ### Updating
 
 `git pull`, or download the ZIP again (your prompts are not touched, but export them first).

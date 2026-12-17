@@ -81,6 +81,7 @@
           <select id="filtro-cat" class="auto"></select>
           <button class="chip" id="solo-preferiti" type="button" aria-pressed="false" data-i18n="mine.fav">★ Favorites</button>
         </div>
+        <div class="categorie" id="filtroTag" role="group" aria-label="Filter by tag" data-i18n-attr="aria-label:mine.tagFilter" hidden></div>
         <div class="griglia" id="lista"></div>
       </div>
     </section>
@@ -100,6 +101,13 @@
             <span class="campo-aiuto" data-i18n="ed.textHint">Use {name} for the parts that change, e.g. {brand} or {audience}.</span>
             <span class="campo-aiuto" id="edVariabili"></span>
           </label>
+          <div class="campo-tag">
+            <label for="edTag" data-i18n="ed.tags">Tags (optional)</label>
+            <div class="tag-scelti" id="edTagScelti"></div>
+            <input type="text" id="edTag" maxlength="200" autocomplete="off" enterkeyhint="done" aria-describedby="edTagAiuto" placeholder="Add a tag…" data-i18n-attr="placeholder:ed.tagsPh">
+            <div class="tag-scelti" id="edTagSugg" hidden></div>
+            <span class="campo-aiuto" id="edTagAiuto" data-i18n="ed.tagsHint">Press Enter or comma to add one, e.g. a client or a project. Up to 10.</span>
+          </div>
           <label><span data-i18n="ed.notes">Notes (optional)</span>
             <textarea id="edNote" rows="3" class="corto testo-normale"></textarea>
           </label>
@@ -122,7 +130,7 @@
       </div>
       <div>
         <h2 data-i18n="foot.privacy">Privacy</h2>
-        <p data-i18n="foot.privacyText">Your prompts stay in your browser: nothing is sent to any server (unless you click "Open in Claude", which opens claude.ai with that prompt). No cookies, no analytics.</p>
+        <p data-i18n="foot.privacyText">Your prompts, and the field values if you choose to save them, stay in your browser: nothing is sent to any server (unless you click "Open in Claude", which opens claude.ai with that prompt). No cookies, no analytics.</p>
       </div>
       <div>
         <h2 data-i18n="foot.ai">AI and licenses</h2>

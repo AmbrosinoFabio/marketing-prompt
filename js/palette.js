@@ -47,7 +47,7 @@
       MP.store.tutti().forEach(function (p) {
         out.push({
           gruppo: "pal.mine", titolo: p.titolo, sub: (p.preferito ? "★ " : "") + MP.categoria(p.categoria).nome, icona: "nota",
-          cerca: p.testo.slice(0, 400),
+          cerca: MP.store.pulisciTag(p.tag).map(function (t) { return "#" + t; }).join(" ") + " " + p.testo.slice(0, 400),
           azione: function () {
             if (qui === "miei-prompt.html" && MP.usaMio) MP.usaMio(p.id);
             else MP.vai("miei-prompt.html?usa=" + encodeURIComponent(p.id));
@@ -168,9 +168,10 @@
     if (altro) {
       // closing a window with something typed in it would lose that text (e.g. the editor)
       var compilato = Array.prototype.some.call(altro.querySelectorAll("input, textarea"), function (x) {
-        return x.type !== "file" && x.value.trim() !== "";
+        // not typed by the user: checkboxes and remembered values (they are saved anyway)
+        return x.type !== "file" && x.type !== "checkbox" && !x.classList.contains("da-ricordo") && x.value.trim() !== "";
       });
-      if (compilato) { MP.toast(MP.t("pal.busy")); return; }
+      if (compilato || altro.querySelector("#edTagScelti .tag")) { MP.toast(MP.t("pal.busy")); return; }
       altro.close();
     }
     input.value = "";

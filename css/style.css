@@ -202,6 +202,13 @@ textarea.testo-normale{font-family:var(--f-body);font-size:var(--fs-md)}
 .anteprima .val-link{background:var(--acc-soft);color:var(--acc-text);border-radius:var(--r-xs);padding:0 3px;outline:1px dashed var(--acc)}
 .campi .da-link{border-color:var(--acc);background:var(--acc-soft)}
 .avviso-link{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:var(--r-s);font-size:var(--fs-md);color:var(--ink);background:var(--acc-soft);border:1px solid var(--acc)}
+/* remembered values (js/dialogo.js): quieter than a shared link's, they are the user's own */
+.campi .da-ricordo{border-style:dashed;border-color:var(--acc)}
+.avviso-ricordi{padding:10px 12px;border-radius:var(--r-s);font-size:var(--fs-md);color:var(--ink2);background:var(--bg3);border:1px dashed var(--acc)}
+.ricorda{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.ricorda .campo-aiuto{flex-basis:100%}
+.spunta{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:var(--fs-md);cursor:pointer}
+.spunta input{width:18px;height:18px;flex:none;accent-color:var(--acc)}
 .anteprima mark{background:var(--var);color:var(--var-ink);border-radius:var(--r-xs);padding:0 3px}
 .consiglio{background:var(--bg3);border-left:3px solid var(--acc);padding:12px 14px;border-radius:0 var(--r) var(--r) 0;font-size:var(--fs-md);color:var(--ink2)}
 .consiglio strong{color:var(--ink)}
@@ -233,6 +240,14 @@ textarea.testo-normale{font-family:var(--f-body);font-size:var(--fs-md)}
 .estratto{white-space:pre-line;font-family:var(--f-mono);font-size:var(--fs-xs) !important;line-height:1.55;background:var(--code);border:1px solid var(--line);border-radius:8px;padding:10px;max-height:8.5em;overflow:hidden}
 .campo-aiuto{font-weight:400;font-size:var(--fs-sm);color:var(--ink3)}
 select.auto{width:auto}
+/* tags: on the cards (filter), in the editor (remove) and as suggestions (add) */
+.campo-tag{display:grid;gap:7px}
+.tag-scelti{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
+.tag{display:inline-flex;align-items:center;gap:5px;min-height:26px;max-width:100%;padding:2px 8px;border:1px solid var(--line2);border-radius:var(--r-pill);background:var(--bg3);color:var(--ink2);font-size:var(--fs-xs);font-weight:500;cursor:pointer;overflow-wrap:anywhere;text-align:left}
+.tag:hover{border-color:var(--ink3);color:var(--ink)}
+.tag[aria-pressed="true"]{background:var(--acc-soft);border-color:var(--acc);color:var(--acc-text)}
+.tag.nuovo{background:none;border-style:dashed}
+.tag .ico{width:12px;height:12px}
 
 /* ---------- toast ---------- */
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(16px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:var(--r);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:300;font-size:var(--fs-md);font-weight:500;max-width:calc(100vw - 32px)}

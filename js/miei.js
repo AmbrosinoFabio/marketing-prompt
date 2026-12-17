@@ -10,6 +10,39 @@
     var selCat = document.getElementById("filtro-cat");
     var bFav = document.getElementById("solo-preferiti");
     var soloPreferiti = false;
+    var filtroTag = document.getElementById("filtroTag");
+    var tagAttivo = ""; // normalized tag, "" = no filter
+    var MAX_TAG_RIGA = 24; // tags in the filter row (the others: search, or click one on a card)
+
+    function tagDi(p) { return MP.store.pulisciTag(p.tag); }
+    /** Every tag in use: [{ k (normalized), nome, n }], most used first. */
+    function tuttiITag(prompt) {
+      var m = new Map();
+      prompt.forEach(function (p) {
+        tagDi(p).forEach(function (t) {
+          var k = MP.normalizza(t);
+          if (m.has(k)) m.get(k).n++; else m.set(k, { k: k, nome: t, n: 1 });
+        });
+      });
+      return Array.from(m.values()).sort(function (a, b) { return b.n - a.n || a.nome.localeCompare(b.nome); });
+    }
+    function scegliTag(k) { tagAttivo = tagAttivo === k ? "" : k; disegna(); }
+
+    function disegnaTag(tutti) {
+      var elenco = tuttiITag(tutti);
+      if (!elenco.some(function (t) { return t.k === tagAttivo; })) tagAttivo = ""; // its last prompt is gone
+      var fuoco = filtroTag.contains(document.activeElement) ? document.activeElement.getAttribute("data-tag") : null;
+      filtroTag.textContent = "";
+      filtroTag.hidden = !elenco.length;
+      elenco.filter(function (t, i) { return i < MAX_TAG_RIGA || t.k === tagAttivo; }).forEach(function (t) {
+        var b = MP.bottone("chip", null, "#" + t.nome + " · " + t.n);
+        b.setAttribute("data-tag", t.k);
+        b.setAttribute("aria-pressed", t.k === tagAttivo ? "true" : "false");
+        b.addEventListener("click", function () { scegliTag(t.k); });
+        filtroTag.appendChild(b);
+        if (t.k === fuoco) b.focus(); // the row is drawn again: keep the keyboard where it was
+      });
+    }
 
     if (!MP.store.disponibile()) {
       var av = document.getElementById("avviso-storage");
@@ -37,10 +70,13 @@
     function disegna() {
       var tutti = MP.store.tutti();
       var q = MP.normalizza(cerca.value.trim()), parole = q ? q.split(/\s+/) : [];
+      disegnaTag(tutti);
       var filtrati = tutti.filter(function (p) {
+        var tag = tagDi(p);
+        if (tagAttivo && !tag.some(function (t) { return MP.normalizza(t) === tagAttivo; })) return false;
         if (soloPreferiti && !p.preferito) return false;
         if (selCat.value && p.categoria !== selCat.value) return false;
-        var t = MP.normalizza(p.titolo + " " + p.testo + " " + p.note);
+        var t = MP.normalizza(p.titolo + " " + p.testo + " " + p.note + " " + tag.map(function (t) { return "#" + t; }).join(" "));
         return parole.every(function (w) { return t.indexOf(w) >= 0; });
       });
       // favorites first, then most recently edited
@@ -89,6 +125,23 @@
         s.appendChild(MP.el("h3", null, p.titolo));
         var anteprima = p.testo.length > 180 ? p.testo.slice(0, 180) + "…" : p.testo;
         s.appendChild(MP.el("p", "estratto", anteprima));
+        var tag = tagDi(p);
+        if (tag.length) {
+          var rigaTag = MP.el("div", "tag-scelti");
+          tag.forEach(function (t) {
+            var k = MP.normalizza(t);
+            var b = MP.bottone("tag", null, "#" + t);
+            b.title = MP.t("mine.tagShow", "#" + t);
+            b.setAttribute("aria-pressed", k === tagAttivo ? "true" : "false");
+            b.addEventListener("click", function () {
+              scegliTag(k);
+              var chip = Array.prototype.filter.call(filtroTag.children, function (c) { return c.getAttribute("data-tag") === k; })[0];
+              if (chip) chip.focus();
+            });
+            rigaTag.appendChild(b);
+          });
+          s.appendChild(rigaTag);
+        }
         s.appendChild(MP.el("p", "fonte-riga", MP.t("mine.edited", MP.dataIt(p.modificato))));
 
         var piede = MP.el("div", "piede-scheda");
@@ -148,6 +201,68 @@
     }
     fTesto.addEventListener("input", aggiornaVariabili);
 
+    // ----- tags in the editor -----
+    var fTag = document.getElementById("edTag");
+    var boxScelti = document.getElementById("edTagScelti");
+    var boxSugg = document.getElementById("edTagSugg");
+    var scelti = [], esistenti = [];
+
+    /** Adds what is typed (commas separate tags). False if it did not all fit. */
+    function aggiungiTag(testo) {
+      var nuovi = MP.store.pulisciTag(testo.split(","));
+      var uniti = MP.store.pulisciTag(scelti.concat(nuovi));
+      var ok = nuovi.every(function (t) {
+        return uniti.some(function (u) { return MP.normalizza(u) === MP.normalizza(t); });
+      });
+      scelti = uniti;
+      fTag.value = "";
+      if (!ok) MP.toast(MP.t("ed.tagsMax"));
+      disegnaScelti();
+      return ok;
+    }
+    function disegnaScelti() {
+      boxScelti.textContent = "";
+      boxScelti.hidden = !scelti.length;
+      scelti.forEach(function (t) {
+        var b = MP.bottone("tag", null, "#" + t);
+        b.appendChild(MP.icona("chiudi"));
+        b.setAttribute("aria-label", MP.t("ed.tagRemove", "#" + t));
+        b.title = b.getAttribute("aria-label");
+        b.addEventListener("click", function () {
+          scelti = scelti.filter(function (x) { return x !== t; });
+          disegnaScelti();
+          fTag.focus();
+        });
+        boxScelti.appendChild(b);
+      });
+      disegnaSugg();
+    }
+    /** Tags already used elsewhere, filtered by what is being typed. */
+    function disegnaSugg() {
+      var q = MP.normalizza(fTag.value).replace(/^[#\s]+/, "").trim();
+      var presi = scelti.map(MP.normalizza);
+      var mostra = presi.length >= MP.store.MAX_TAG ? [] : esistenti.filter(function (t) {
+        return presi.indexOf(t.k) < 0 && t.k.indexOf(q) >= 0;
+      }).slice(0, 8);
+      boxSugg.textContent = "";
+      boxSugg.hidden = !mostra.length;
+      if (mostra.length) boxSugg.appendChild(MP.el("span", "campo-aiuto", MP.t("ed.tagsYours")));
+      mostra.forEach(function (t) {
+        var b = MP.bottone("tag nuovo", null, "#" + t.nome);
+        b.setAttribute("aria-label", MP.t("ed.tagAdd", "#" + t.nome));
+        b.addEventListener("click", function () { aggiungiTag(t.nome); fTag.focus(); });
+        boxSugg.appendChild(b);
+      });
+    }
+    fTag.addEventListener("input", function () {
+      if (fTag.value.indexOf(",") >= 0) aggiungiTag(fTag.value); else disegnaSugg();
+    });
+    fTag.addEventListener("keydown", function (e) {
+      if (e.isComposing) return;
+      if (e.key === "Enter") { e.preventDefault(); if (fTag.value.trim()) aggiungiTag(fTag.value); } // not "Save"
+      else if (e.key === "Backspace" && !fTag.value && scelti.length) { scelti = scelti.slice(0, -1); disegnaScelti(); }
+    });
+
     function editor(p) {
       inModifica = p || null;
       document.getElementById("edTitoloDlg").textContent = MP.t(p ? "ed.edit" : "ed.new");
@@ -155,6 +270,10 @@
       fCat.value = p ? p.categoria : "altro";
       fTesto.value = p ? p.testo : "";
       fNote.value = p ? p.note : "";
+      fTag.value = "";
+      scelti = p ? tagDi(p) : [];
+      esistenti = tuttiITag(MP.store.tutti());
+      disegnaScelti();
       aggiornaVariabili();
       dlg.showModal();
       fTitolo.focus();
@@ -163,11 +282,13 @@
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       if (!fTesto.value.trim()) { MP.toast(MP.t("ed.needText")); fTesto.focus(); return; }
+      if (fTag.value.trim() && !aggiungiTag(fTag.value)) return; // typed but not confirmed with Enter
       var rec = inModifica ? Object.assign({}, inModifica) : {};
       rec.titolo = fTitolo.value.trim();
       rec.categoria = fCat.value;
       rec.testo = fTesto.value;
       rec.note = fNote.value.trim();
+      rec.tag = scelti.slice();
       if (MP.store.salva(rec)) { MP.toast(MP.t("mine.savedOk")); dlg.close(); disegna(); }
     });
     document.getElementById("edAnnulla").addEventListener("click", function () { dlg.close(); });

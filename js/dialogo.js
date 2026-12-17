@@ -113,6 +113,8 @@
 
     // values from a shared link: say so first, before the user copies anything
     var daLink = Object.create(null); // field name → true while it still holds the link's value
+    var daRicordo = Object.create(null); // field name → true while it still holds a remembered value
+    var brevi = []; // fields that may be remembered: all except the long "paste your text here" ones
     var link = opzioni.valoriLink;
     var avvisoLink = null;
 
@@ -142,6 +144,7 @@
         inp.addEventListener("input", function () {
           valori[n] = inp.value;
           if (daLink[n]) { delete daLink[n]; inp.classList.remove("da-link"); } // now it is the user's own text
+          if (daRicordo[n]) { delete daRicordo[n]; inp.classList.remove("da-ricordo"); }
           aggiorna();
         });
         if (link && link.valori[n] !== undefined) {
@@ -153,10 +156,84 @@
         campi.appendChild(lab);
         input.push(inp);
         campoPer[n] = inp;
+        if (!lungo) brevi.push(n);
         if (info.esempio && !lungo) esempioPer[n] = info.esempio;
       });
       sx.appendChild(campi);
+      if (MP.ricordi && brevi.length && MP.store.disponibile()) creaRicordi(campi);
       sx.appendChild(el("p", "fonte-riga", MP.t("lib.fieldsNote")));
+    }
+
+    // ----- remembered values: checkbox, notice, "forget" button -----
+    var avvisoRicordi, bDimentica;
+    function creaRicordi(campi) {
+      avvisoRicordi = el("div", "avviso-ricordi");
+      avvisoRicordi.setAttribute("role", "status");
+      avvisoRicordi.hidden = true;
+      sx.insertBefore(avvisoRicordi, campi);
+
+      var riga = el("div", "ricorda");
+      var lab = el("label", "spunta");
+      var ck = document.createElement("input");
+      ck.type = "checkbox";
+      ck.checked = MP.ricordi.attivo();
+      var aiuto = el("p", "campo-aiuto", MP.t("lib.rememberHint"));
+      aiuto.id = "ricordaAiuto";
+      ck.setAttribute("aria-describedby", aiuto.id);
+      lab.appendChild(ck);
+      lab.appendChild(el("span", null, MP.t("lib.remember")));
+      riga.appendChild(lab);
+      bDimentica = MP.bottone("link-bottone", null, MP.t("lib.rememberForget"));
+      bDimentica.hidden = !MP.ricordi.presenti();
+      riga.appendChild(bDimentica);
+      riga.appendChild(aiuto);
+      sx.appendChild(riga);
+
+      ck.addEventListener("change", function () {
+        if (!MP.ricordi.attiva(ck.checked)) { ck.checked = !ck.checked; return; }
+        if (ck.checked) { mettiRicordi(); aggiorna(); }
+        MP.toast(MP.t(ck.checked ? "lib.rememberOn" : "lib.rememberOff"));
+      });
+      bDimentica.addEventListener("click", function () {
+        if (!MP.ricordi.dimentica()) return;
+        Object.keys(daRicordo).forEach(function (n) { campoPer[n].value = ""; delete valori[n]; });
+        togliSegniRicordi();
+        bDimentica.hidden = true;
+        ck.focus();
+        aggiorna();
+        MP.toast(MP.t("lib.rememberForgotten"));
+      });
+      if (ck.checked) mettiRicordi();
+    }
+    /** Fills the empty short fields with the saved values (a shared link's values win). */
+    function mettiRicordi() {
+      var salvati = MP.ricordi.leggi();
+      brevi.forEach(function (n) {
+        if (salvati[n] === undefined || (valori[n] || "").trim()) return;
+        campoPer[n].value = valori[n] = salvati[n];
+        daRicordo[n] = true;
+        campoPer[n].classList.add("da-ricordo");
+      });
+      var quanti = Object.keys(daRicordo).length;
+      avvisoRicordi.textContent = quanti === 1 ? MP.t("lib.rememberFilled1") : MP.t("lib.rememberFilledN", quanti);
+      avvisoRicordi.hidden = !quanti;
+    }
+    function togliSegniRicordi() {
+      Object.keys(daRicordo).forEach(function (n) { campoPer[n].classList.remove("da-ricordo"); });
+      daRicordo = Object.create(null);
+      if (avvisoRicordi) avvisoRicordi.hidden = true;
+    }
+    /** Called on copy, share and "Open in Claude". Skips what the user did not write:
+        values still coming from a shared link, and the examples left as they are. */
+    function ricorda() {
+      if (!bDimentica || !MP.ricordi.attivo()) return;
+      var da = Object.create(null);
+      brevi.forEach(function (n) {
+        var v = (valori[n] || "").trim();
+        if (v && !daLink[n] && v !== esempioPer[n]) da[n] = v;
+      });
+      MP.ricordi.salva(da);
+      bDimentica.hidden = !MP.ricordi.presenti();
     }
 
     if (link && (link.n || link.ignorati)) {
@@ -289,7 +366,7 @@
     }
 
     var bCopia = MP.bottone("btn primario", "copia", MP.t("lib.copy"));
-    var copiaSubito = function () { MP.copia(MP.compila(p.testo, valori), bCopia); };
+    var copiaSubito = function () { ricorda(); MP.copia(MP.compila(p.testo, valori), bCopia); };
     var copia = function () { controllaCampi(copiaSubito, "lib.copyAnyway"); };
     bCopia.addEventListener("click", copia);
     piede.appendChild(bCopia);
@@ -300,6 +377,7 @@
     MP.etichettaBottone(bClaude, "esterno", MP.t("lib.openClaude"));
     bClaude.title = MP.t("lib.openClaudeTip");
     var apriClaude = function () {
+      ricorda();
       var testo = MP.compila(p.testo, valori);
       MP.copia(testo, null, MP.t("lib.openClaudeCopied"));
       var url = "https://claude.ai/new?q=" + encodeURIComponent(testo);
@@ -320,6 +398,7 @@
       MP.etichettaBottone(bLink, "link", MP.t("lib.share"));
       bLink.title = MP.t("lib.shareTip");
       var copiaLink = function (conValori) {
+        ricorda();
         var l = MP.linkCondivisione(p, conValori ? valori : null);
         var msg = conValori === null ? MP.t("lib.linkCopiedEmpty") : MP.t("lib.linkCopied");
         if (l.tagliati) msg += " " + MP.t("lib.linkCut");
@@ -360,6 +439,7 @@
         Object.keys(daLink).forEach(function (n) { campoPer[n].classList.remove("da-link"); });
         daLink = Object.create(null);
         if (avvisoLink) avvisoLink.remove();
+        togliSegniRicordi();
         avvisoCampi.hidden = true;
         aggiorna();
         if (input[0]) input[0].focus();
