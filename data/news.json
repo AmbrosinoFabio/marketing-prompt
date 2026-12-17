@@ -1,6 +1,46 @@
 {
- "aggiornato": "2026-12-16T16:38:25Z",
+ "aggiornato": "2026-12-17T12:16:13Z",
  "voci": [
+  {
+   "titolo": "7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)",
+   "url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
+   "fonte": "Ahrefs Blog",
+   "tipo": "marketing",
+   "data": "2026-12-17T12:05:06Z",
+   "estratto": "Now you can go beyond organic search, and estimate almost any website’s performance across other crucial online channels: AI, social, paid ads, display, email, newsletters, referrals, and direct. Find your competitor’s hottest social content, track down the niche communities…"
+  },
+  {
+   "titolo": "How to Develop a Signature Instagram Reels Style That Gets Shared",
+   "url": "https://www.socialmediaexaminer.com/how-to-develop-a-signature-instagram-reels-style-that-gets-shared/",
+   "fonte": "Social Media Examiner",
+   "tipo": "marketing",
+   "data": "2026-12-17T11:00:00Z",
+   "estratto": "Wondering why your Instagram Reels get skipped while other creators’ videos get shared? Want to build one recognizable Reels series that Instagram recommends to people who don’t follow you? ​In this article, you’ll discover how to use the VASE framework to find, test, and brand…"
+  },
+  {
+   "titolo": "Video Edit Checklist Prompt, AI Search Everywhere Optimization, and Industry News",
+   "url": "https://www.socialmediaexaminer.com/video-edit-checklist-prompt-ai-search-everywhere-optimization-and-industry-news/",
+   "fonte": "Social Media Examiner",
+   "tipo": "marketing",
+   "data": "2026-12-17T10:30:00Z",
+   "estratto": "General Access includes all of AI Business World, and through tomorrow it’s $750 off with this week’s extra $100. Save $750 on tickets → Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you…"
+  },
+  {
+   "titolo": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-17T00:00:00Z",
+   "estratto": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+  },
+  {
+   "titolo": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-16T20:00:00Z",
+   "estratto": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+  },
   {
    "titolo": "Advancing frontier cyber defense with Gemini Titanium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -40,6 +80,14 @@
    "tipo": "ai",
    "data": "2026-12-16T00:00:00Z",
    "estratto": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+  },
+  {
+   "titolo": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-16T00:00:00Z",
+   "estratto": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
   },
   {
    "titolo": "Gemini Decision 2: A frontier decision model",
@@ -116,7 +164,7 @@
   {
    "titolo": "How scientists really use AI, according to new data",
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "fonte": "Google Gemini",
+   "fonte": "Google AI Blog",
    "tipo": "ai",
    "data": "2026-12-15T15:00:00Z",
    "estratto": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
@@ -432,54 +480,6 @@
    "tipo": "marketing",
    "data": "2026-12-10T11:00:00Z",
    "estratto": "Want to know what to post on Instagram when you only have a few hours a week? Wondering whether carousels, reels, Instagram Live, or long-form video will get you the most reach? ​In this article, you’ll discover which Instagram formats to prioritize, which to skip, and how to…"
-  },
-  {
-   "titolo": "Troubleshooting Strategic Plans, Centralized AI Brains, and Industry News",
-   "url": "https://www.socialmediaexaminer.com/troubleshooting-strategic-plans-centralized-ai-brains-and-industry-news/",
-   "fonte": "Social Media Examiner",
-   "tipo": "marketing",
-   "data": "2026-12-10T10:30:00Z",
-   "estratto": "At AI Business World, Jonathan Mast shows you how to teach AI to sound like you. See the AI sessions → Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you won’t want to miss these. In…"
-  },
-  {
-   "titolo": "Reconstructing molecular structures with AI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-10T08:00:00Z",
-   "estratto": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-  },
-  {
-   "titolo": "Try your Google AI Ultra plan in eligible coding agents",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-09T22:30:00Z",
-   "estratto": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
-  },
-  {
-   "titolo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-09T18:00:00Z",
-   "estratto": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
-  },
-  {
-   "titolo": "We’re co-designing an AI research assistant for policymakers.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-09T17:00:00Z",
-   "estratto": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
-  },
-  {
-   "titolo": "7 ways to take the stress out of wedding planning with Gemini",
-   "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-09T17:00:00Z",
-   "estratto": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating chart."
   }
  ]
 }
