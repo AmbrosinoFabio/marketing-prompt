@@ -12,6 +12,8 @@
     var soloPreferiti = false;
     var filtroTag = document.getElementById("filtroTag");
     var tagAttivo = ""; // normalized tag, "" = no filter
+    var PAGINA = 100; // cards drawn at a time: thousands together made every click slow
+    var limite = PAGINA, ultimiFiltri = "";
     var MAX_TAG_RIGA = 24; // tags in the filter row (the others: search, or click one on a card)
 
     function tagDi(p) { return MP.store.pulisciTag(p.tag); }
@@ -28,8 +30,7 @@
     }
     function scegliTag(k) { tagAttivo = tagAttivo === k ? "" : k; disegna(); }
 
-    function disegnaTag(tutti) {
-      var elenco = tuttiITag(tutti);
+    function disegnaTag(elenco) {
       if (!elenco.some(function (t) { return t.k === tagAttivo; })) tagAttivo = ""; // its last prompt is gone
       var fuoco = filtroTag.contains(document.activeElement) ? document.activeElement.getAttribute("data-tag") : null;
       filtroTag.textContent = "";
@@ -70,13 +71,16 @@
     function disegna() {
       var tutti = MP.store.tutti();
       var q = MP.normalizza(cerca.value.trim()), parole = q ? q.split(/\s+/) : [];
-      disegnaTag(tutti);
+      var elencoTag = tuttiITag(tutti);
+      disegnaTag(elencoTag);
+      var filtri = [q, selCat.value, soloPreferiti, tagAttivo].join("\n");
+      if (filtri !== ultimiFiltri) { ultimiFiltri = filtri; limite = PAGINA; }
       var filtrati = tutti.filter(function (p) {
-        var tag = tagDi(p);
-        if (tagAttivo && !tag.some(function (t) { return MP.normalizza(t) === tagAttivo; })) return false;
+        if (tagAttivo && !tagDi(p).some(function (t) { return MP.normalizza(t) === tagAttivo; })) return false;
         if (soloPreferiti && !p.preferito) return false;
         if (selCat.value && p.categoria !== selCat.value) return false;
-        var t = MP.normalizza(p.titolo + " " + p.testo + " " + p.note + " " + tag.map(function (t) { return "#" + t; }).join(" "));
+        if (!parole.length) return true;
+        var t = MP.normalizza(p.titolo + " " + p.testo + " " + p.note + " " + tagDi(p).map(function (t) { return "#" + t; }).join(" "));
         return parole.every(function (w) { return t.indexOf(w) >= 0; });
       });
       // favorites first, then most recently edited
@@ -109,7 +113,7 @@
       }
       if (!filtrati.length) { lista.appendChild(MP.el("div", "vuoto", MP.t("mine.none"))); return; }
 
-      filtrati.forEach(function (p) {
+      filtrati.slice(0, limite).forEach(function (p) {
         var s = MP.el("article", "scheda");
         var top = MP.el("div", "riga-top");
         top.appendChild(MP.el("span", "etichetta", MP.categoria(p.categoria).nome));
@@ -170,6 +174,17 @@
         s.appendChild(piede);
         lista.appendChild(s);
       });
+      if (filtrati.length > limite) {
+        var altri = MP.bottone("btn mostra-altri", null, MP.t("mine.more", filtrati.length - limite));
+        altri.addEventListener("click", function () {
+          var primo = limite;
+          limite += PAGINA;
+          disegna();
+          var b = lista.children[primo] && lista.children[primo].querySelector(".piede-scheda button");
+          if (b) b.focus(); // keyboard goes on from the first new card
+        });
+        lista.appendChild(altri);
+      }
     }
 
     function usa(p) {

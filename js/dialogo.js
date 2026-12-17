@@ -114,6 +114,7 @@
     // values from a shared link: say so first, before the user copies anything
     var daLink = Object.create(null); // field name → true while it still holds the link's value
     var daRicordo = Object.create(null); // field name → true while it still holds a remembered value
+    var dimenticaUno = Object.create(null); // field name → its "forget this value" button
     var brevi = []; // fields that may be remembered: all except the long "paste your text here" ones
     var link = opzioni.valoriLink;
     var avvisoLink = null;
@@ -153,10 +154,12 @@
           inp.classList.add("da-link");
         }
         lab.appendChild(inp);
-        campi.appendChild(lab);
+        var campo = el("div", "campo");
+        campo.appendChild(lab);
+        campi.appendChild(campo);
         input.push(inp);
         campoPer[n] = inp;
-        if (!lungo) brevi.push(n);
+        if (!lungo && MP.ricordi && MP.ricordi.ammesso(n)) brevi.push(n);
         if (info.esempio && !lungo) esempioPer[n] = info.esempio;
       });
       sx.appendChild(campi);
@@ -171,6 +174,23 @@
       avvisoRicordi.setAttribute("role", "status");
       avvisoRicordi.hidden = true;
       sx.insertBefore(avvisoRicordi, campi);
+      brevi.forEach(function (n) {
+        var b = MP.bottone("link-bottone dimentica-uno", null, MP.t("lib.forgetOne"));
+        b.setAttribute("aria-label", MP.t("lib.forgetOneOf", (dichiarate[n] && dichiarate[n].etichetta) || n));
+        b.addEventListener("click", function () {
+          if (!MP.ricordi.togli(n)) return;
+          if (daRicordo[n]) { // still the saved value: empty the field; a value typed since then stays
+            campoPer[n].value = ""; delete valori[n];
+            delete daRicordo[n]; campoPer[n].classList.remove("da-ricordo");
+          }
+          campoPer[n].focus();
+          mostraSalvati();
+          aggiorna();
+          MP.toast(MP.t("lib.forgotOne"));
+        });
+        dimenticaUno[n] = b;
+        campoPer[n].closest(".campo").appendChild(b);
+      });
 
       var riga = el("div", "ricorda");
       var lab = el("label", "spunta");
@@ -184,7 +204,6 @@
       lab.appendChild(el("span", null, MP.t("lib.remember")));
       riga.appendChild(lab);
       bDimentica = MP.bottone("link-bottone", null, MP.t("lib.rememberForget"));
-      bDimentica.hidden = !MP.ricordi.presenti();
       riga.appendChild(bDimentica);
       riga.appendChild(aiuto);
       sx.appendChild(riga);
@@ -198,12 +217,22 @@
         if (!MP.ricordi.dimentica()) return;
         Object.keys(daRicordo).forEach(function (n) { campoPer[n].value = ""; delete valori[n]; });
         togliSegniRicordi();
-        bDimentica.hidden = true;
+        mostraSalvati();
         ck.focus();
         aggiorna();
         MP.toast(MP.t("lib.rememberForgotten"));
       });
       if (ck.checked) mettiRicordi();
+      mostraSalvati();
+    }
+    /** Updates notice and "forget" buttons: shown only where there is something to forget. */
+    function mostraSalvati() {
+      var salvati = MP.ricordi.leggi();
+      brevi.forEach(function (n) { dimenticaUno[n].hidden = salvati[n] === undefined; });
+      bDimentica.hidden = !MP.ricordi.presenti();
+      var quanti = Object.keys(daRicordo).length;
+      avvisoRicordi.textContent = quanti === 1 ? MP.t("lib.rememberFilled1") : MP.t("lib.rememberFilledN", quanti);
+      avvisoRicordi.hidden = !quanti;
     }
     /** Fills the empty short fields with the saved values (a shared link's values win). */
     function mettiRicordi() {
@@ -214,9 +243,7 @@
         daRicordo[n] = true;
         campoPer[n].classList.add("da-ricordo");
       });
-      var quanti = Object.keys(daRicordo).length;
-      avvisoRicordi.textContent = quanti === 1 ? MP.t("lib.rememberFilled1") : MP.t("lib.rememberFilledN", quanti);
-      avvisoRicordi.hidden = !quanti;
+      mostraSalvati();
     }
     function togliSegniRicordi() {
       Object.keys(daRicordo).forEach(function (n) { campoPer[n].classList.remove("da-ricordo"); });
@@ -233,7 +260,7 @@
         if (v && !daLink[n] && v !== esempioPer[n]) da[n] = v;
       });
       MP.ricordi.salva(da);
-      bDimentica.hidden = !MP.ricordi.presenti();
+      mostraSalvati();
     }
 
     if (link && (link.n || link.ignorati)) {
@@ -462,7 +489,7 @@
 
     // C copies, unless the user is typing in a field
     dlg.addEventListener("keydown", function (e) {
-      var t = e.target.tagName;
+      var t = e.target.type === "checkbox" ? "" : e.target.tagName; // nothing is typed in a checkbox
       if ((e.key === "c" || e.key === "C") && !e.ctrlKey && !e.metaKey && !e.altKey && t !== "INPUT" && t !== "TEXTAREA") {
         e.preventDefault();
         copia();

@@ -46,8 +46,8 @@
       if (typeof t !== "string" || out.length >= MAX_TAG) return;
       t = t.slice(0, 500).replace(MP.INVISIBILI, "").replace(/[\s,]+/g, " ").replace(/^[#\s]+/, "");
       t = Array.from(t).slice(0, MAX_TAG_LUNGO).join("").trim(); // Array.from: never cuts an emoji in half
-      var k = MP.normalizza(t);
-      if (!t || visti[k]) return;
+      var k = MP.normalizza(t).trim();
+      if (!k || visti[k]) return; // also drops tags made only of accents: nothing to search
       visti[k] = true;
       out.push(t);
     });
@@ -92,12 +92,16 @@
   var CHIAVE_VALORI = "mp_valori";
   var MAX_VALORI = 200, MAX_LUNGO = 200; // values per language, characters per value
 
+  // Field names that suggest private data are never remembered (people choose the names in My prompts).
+  // Whole words only: "pin" matches {pin} and {pin_carta}, not {opinione}.
+  var PRIVATI = /(^|_)(password|passwd|passcode|pwd|psw|pin|otp|token|tokens|secret|segreto|segreta|apikey|api_key|credenziali|credentials|login|username|email|emails|mail|pec|telefono|telefoni|cellulare|phone|phones|indirizzo|indirizzi|address|addresses|iban|cvv|carta_di_credito|numero_carta|credit_card|card_number|codice_fiscale|partita_iva|ssn|passaporto|passport|data_di_nascita|data_nascita|birthday|birth_date|date_of_birth|cognome|surname|last_name|nome_cognome|full_name)\d*(_|$)/;
+
   function leggiCoppie(x) {
     var visti = Object.create(null);
     return (Array.isArray(x) ? x : []).filter(function (c) {
       if (!Array.isArray(c) || typeof c[0] !== "string" || typeof c[1] !== "string") return false;
       if (!/^[a-z][a-z0-9_]{0,39}$/.test(c[0]) || visti[c[0]] || !c[1].trim() || c[1].length > MAX_LUNGO) return false;
-      return (visti[c[0]] = true);
+      return !PRIVATI.test(c[0]) && (visti[c[0]] = true);
     }).slice(-MAX_VALORI);
   }
   function leggiValori() {
@@ -112,6 +116,14 @@
   }
 
   MP.ricordi = {
+    /** False for fields whose name suggests private data. */
+    ammesso: function (nome) { return !PRIVATI.test(nome); },
+    /** Deletes one saved value (current language). */
+    togli: function (nome) {
+      var d = leggiValori();
+      d[MP.lingua] = d[MP.lingua].filter(function (c) { return c[0] !== nome; });
+      return scriviValori(d);
+    },
     attivo: function () { return leggiValori().attivo; },
     attiva: function (si) { var d = leggiValori(); d.attivo = !!si; return scriviValori(d); },
     /** True if something is saved, in any language. */
@@ -128,7 +140,7 @@
       if (!d.attivo) return;
       Object.keys(valori).forEach(function (n) {
         var v = String(valori[n]).replace(MP.INVISIBILI, "").replace(/\s+/g, " ").trim();
-        if (!v || !/^[a-z][a-z0-9_]{0,39}$/.test(n)) return;
+        if (!v || !/^[a-z][a-z0-9_]{0,39}$/.test(n) || PRIVATI.test(n)) return;
         lista = lista.filter(function (c) { return c[0] !== n; });
         if (v.length <= MAX_LUNGO) lista.push([n, v]);
         cambiato = true;
@@ -207,6 +219,8 @@
         // the link to a library prompt is set only by this site, never by a file
         // (a crafted file could take over the library's "Saved - Open" button)
         var i = pos.get(p.id);
+        // backup made before tags existed: keep the tags added since
+        if (i !== undefined && !Array.isArray(grezzo.tag)) p.tag = pulisciTag(lista[i].tag);
         p.origine = i === undefined ? "" : lista[i].origine;
         if (i === undefined) { pos.set(p.id, lista.length); lista.push(p); nuovi++; }
         else if (p.modificato > lista[i].modificato) { lista[i] = p; aggiornati++; }

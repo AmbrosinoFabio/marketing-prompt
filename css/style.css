@@ -207,6 +207,9 @@ textarea.testo-normale{font-family:var(--f-body);font-size:var(--fs-md)}
 .avviso-ricordi{padding:10px 12px;border-radius:var(--r-s);font-size:var(--fs-md);color:var(--ink2);background:var(--bg3);border:1px dashed var(--acc)}
 .ricorda{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
 .ricorda .campo-aiuto{flex-basis:100%}
+.campo{display:grid;gap:5px}
+.dimentica-uno{justify-self:end;font-size:var(--fs-sm)}
+.mostra-altri{grid-column:1/-1;justify-self:center}
 .spunta{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:var(--fs-md);cursor:pointer}
 .spunta input{width:18px;height:18px;flex:none;accent-color:var(--acc)}
 .anteprima mark{background:var(--var);color:var(--var-ink);border-radius:var(--r-xs);padding:0 3px}
