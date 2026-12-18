@@ -1,6 +1,70 @@
 {
- "aggiornato": "2026-12-17T12:16:13Z",
+ "aggiornato": "2026-12-18T11:54:48Z",
  "voci": [
+  {
+   "titolo": "Guard document review outputs and test the local batch flow (#3497)",
+   "url": "https://github.com/openai/openai-cookbook/commit/e072c7cf5ba84d0a63ca509ecb797e194715c4e9",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-17T21:54:50Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "Check for a completed agent turn in the Daytona sandbox example (#3500)",
+   "url": "https://github.com/openai/openai-cookbook/commit/a922c0f59acb36357e4007bd21e25c7b950f8244",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-17T21:30:44Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-17T17:00:00Z",
+   "estratto": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+  },
+  {
+   "titolo": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "fonte": "Google AI Blog",
+   "tipo": "ai",
+   "data": "2026-12-17T17:00:00Z",
+   "estratto": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+  },
+  {
+   "titolo": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "fonte": "Google AI Blog",
+   "tipo": "ai",
+   "data": "2026-12-17T17:00:00Z",
+   "estratto": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+  },
+  {
+   "titolo": "A new fund to help scientists validate AI-generated ideas",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-17T17:00:00Z",
+   "estratto": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs."
+  },
+  {
+   "titolo": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-17T14:00:00Z",
+   "estratto": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
+  },
+  {
+   "titolo": "The role of unique data and proprietary research in AEO",
+   "url": "https://blog.hubspot.com/marketing/original-research-for-aeo",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-17T13:30:01Z",
+   "estratto": "Companies publish research to enhance their brand reputation and attract leads. But in the answer engine era, there’s another important reason: Proprietary research provides exclusive data that can surface brands in search and AI platforms."
+  },
   {
    "titolo": "7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)",
    "url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
@@ -124,7 +188,7 @@
   {
    "titolo": "A more helpful creative agent in Google Flow",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "fonte": "Google Gemini",
+   "fonte": "Google AI Blog",
    "tipo": "ai",
    "data": "2026-12-15T18:00:00Z",
    "estratto": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
@@ -416,70 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-10T17:00:00Z",
    "estratto": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…"
-  },
-  {
-   "titolo": "Accurate, robust transcription for real-world audio",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-10T17:00:00Z",
-   "estratto": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing."
-  },
-  {
-   "titolo": "Our work with the Farm Bureau to support U.S. farmers",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-10T16:00:00Z",
-   "estratto": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
-  },
-  {
-   "titolo": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-10T15:00:00Z",
-   "estratto": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-  },
-  {
-   "titolo": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-10T14:00:00Z",
-   "estratto": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-  },
-  {
-   "titolo": "Probabilistic vs. deterministic AI: Why AI answers change",
-   "url": "https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-10T13:30:02Z",
-   "estratto": "A brand might appear in one ChatGPT recommendation and disappear from the next, even with the same prompt. For marketers tracking AI visibility, that inconsistency makes it difficult to tell whether a change reflects a sustained shift in brand presence or ordinary variation…"
-  },
-  {
-   "titolo": "Additional privacy information for Australian users",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-10T12:00:00Z",
-   "estratto": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-  },
-  {
-   "titolo": "Everything Old in SEO Is New Again",
-   "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
-   "fonte": "Ahrefs Blog",
-   "tipo": "marketing",
-   "data": "2026-12-10T11:02:55Z",
-   "estratto": "Authority scoring had a formal precedent by 1953. Content chunking entered cognitive psychology in 1956. And by the 1960s, citation indexes were tracking which papers other researchers kept referencing. That’s the academic predecessor to backlinks and brand mentions. None of …"
-  },
-  {
-   "titolo": "Instagram Content in 2027: What’s Worth Your Time (and What Isn’t)",
-   "url": "https://www.socialmediaexaminer.com/instagram-content-in-2027-whats-worth-your-time-and-what-isnt/",
-   "fonte": "Social Media Examiner",
-   "tipo": "marketing",
-   "data": "2026-12-10T11:00:00Z",
-   "estratto": "Want to know what to post on Instagram when you only have a few hours a week? Wondering whether carousels, reels, Instagram Live, or long-form video will get you the most reach? ​In this article, you’ll discover which Instagram formats to prioritize, which to skip, and how to…"
   }
  ]
 }
