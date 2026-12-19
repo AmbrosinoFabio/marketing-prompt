@@ -1,6 +1,78 @@
 {
- "aggiornato": "2026-12-18T11:54:48Z",
+ "aggiornato": "2026-12-19T11:25:15Z",
  "voci": [
+  {
+   "titolo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "fonte": "Google AI Blog",
+   "tipo": "ai",
+   "data": "2026-12-18T16:00:00Z",
+   "estratto": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+  },
+  {
+   "titolo": "Introducing Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-18T16:00:00Z",
+   "estratto": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks."
+  },
+  {
+   "titolo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-18T11:30:00Z",
+   "estratto": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+  },
+  {
+   "titolo": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-18T08:00:00Z",
+   "estratto": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  },
+  {
+   "titolo": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-18T08:00:00Z",
+   "estratto": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+  },
+  {
+   "titolo": "Level Up Your SEO Strategy with a Product Mindset — Whiteboard Friday",
+   "url": "https://moz.com/blog/seo-strategy-with-product-mindset-whiteboard-friday",
+   "fonte": "Moz Blog",
+   "tipo": "marketing",
+   "data": "2026-12-18T08:00:00Z",
+   "estratto": "Frustrated by technical SEO tickets that never get fixed? In this episode of Whiteboard Friday, Gus Pelogia explains how adopting a \"product mindset\" can bridge the gap between SEOs and developers. Learn how to leverage sprint planning and discovery meetings, bundle tasks into…"
+  },
+  {
+   "titolo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-18T00:00:00Z",
+   "estratto": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+  },
+  {
+   "titolo": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-18T00:00:00Z",
+   "estratto": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+  },
+  {
+   "titolo": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-18T00:00:00Z",
+   "estratto": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+  },
   {
    "titolo": "Guard document review outputs and test the local batch flow (#3497)",
    "url": "https://github.com/openai/openai-cookbook/commit/e072c7cf5ba84d0a63ca509ecb797e194715c4e9",
@@ -408,78 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-11T17:00:00Z",
    "estratto": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters."
-  },
-  {
-   "titolo": "What is query fan-out? A marketer's guide to how AI search picks sources",
-   "url": "https://blog.hubspot.com/marketing/query-fan-out",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-11T13:30:02Z",
-   "estratto": "Ask an AI tool to help you pick a standing desk, and it “thinks” and then delivers a list of options in what seems like a blink of an eye. But in reality, a lot is going on behind the scenes. Before it answers, AI tools quietly run a handful of searches of their own: prices…"
-  },
-  {
-   "titolo": "SMS marketing strategy: From consent to conversion [2026]",
-   "url": "https://blog.hubspot.com/marketing/sms-marketing-strategy",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-11T13:30:01Z",
-   "estratto": "Texts get read fast, which makes them easy to get wrong. A solid SMS marketing strategy starts with permission and ends with proof that the messages paid off. This guide walks through each step, from consent to conversion, and shows where HubSpot Marketing Hub SMS fits along the…"
-  },
-  {
-   "titolo": "How to Analyze Behavioral Data for Search — Whiteboard Friday",
-   "url": "https://moz.com/blog/behavioral-data-for-search-whiteboard-friday",
-   "fonte": "Moz Blog",
-   "tipo": "marketing",
-   "data": "2026-12-11T08:00:00Z",
-   "estratto": "Learn how to analyze behavioral data to improve your search performance. Discover the three levels of diagnostic tools — from basic GSC data to advanced neuromarketing metrics — and how to use them to optimize the entire search journey."
-  },
-  {
-   "titolo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-11T00:00:00Z",
-   "estratto": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-  },
-  {
-   "titolo": "Get more done in Chrome with 3 updates to skills",
-   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-10T18:00:00Z",
-   "estratto": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you."
-  },
-  {
-   "titolo": "New updates to SynthID Detector",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-10T17:00:00Z",
-   "estratto": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-  },
-  {
-   "titolo": "Playground is expanding to more countries and languages around the world.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-10T17:00:00Z",
-   "estratto": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-  },
-  {
-   "titolo": "Search Live adds new visual responses for your voice conversations.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-10T17:00:00Z",
-   "estratto": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
-  },
-  {
-   "titolo": "Hand off more to-dos with new connected apps in Gemini.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-10T17:00:00Z",
-   "estratto": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…"
   }
  ]
 }
