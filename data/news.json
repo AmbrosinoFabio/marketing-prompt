@@ -1,6 +1,30 @@
 {
- "aggiornato": "2026-12-19T11:25:15Z",
+ "aggiornato": "2026-12-21T14:04:07Z",
  "voci": [
+  {
+   "titolo": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-21T14:00:00Z",
+   "estratto": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+  },
+  {
+   "titolo": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-21T06:00:00Z",
+   "estratto": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+  },
+  {
+   "titolo": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-21T05:44:00Z",
+   "estratto": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+  },
   {
    "titolo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -456,30 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-11T19:16:07Z",
    "estratto": ""
-  },
-  {
-   "titolo": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-11T19:00:00Z",
-   "estratto": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-  },
-  {
-   "titolo": "Add audio understanding cookbook for GPT-Live voice tuning (#3422)",
-   "url": "https://github.com/openai/openai-cookbook/commit/e4cde16e0bfa964b171f0691ea02600b8fbe62ef",
-   "fonte": "OpenAI cookbook (GitHub)",
-   "tipo": "ai",
-   "data": "2026-12-11T18:50:36Z",
-   "estratto": ""
-  },
-  {
-   "titolo": "14 of the top Nano Banana trends of 2026",
-   "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-11T17:00:00Z",
-   "estratto": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters."
   }
  ]
 }

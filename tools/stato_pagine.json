@@ -1,8 +1,8 @@
 {
  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices.md": {
   "nome": "Claude prompting best practices",
-  "hash": "93683cb16472ef6e6ab6b1dc1eec2e727239e3414135a8343f720120e980b7a5",
-  "controllato": "2026-12-19"
+  "hash": "bd15a26f100a98d1e7757e9899d40d6ac7dec0ae3e95e0cda444ba8d9e81a93d",
+  "controllato": "2026-12-21"
  },
  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview.md": {
   "nome": "Claude prompt engineering overview",
