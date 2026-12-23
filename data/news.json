@@ -1,6 +1,46 @@
 {
- "aggiornato": "2026-12-22T13:23:31Z",
+ "aggiornato": "2026-12-23T13:00:23Z",
  "voci": [
+  {
+   "titolo": "Clarify the title of the GPT-Live guardrails cookbook (#3588)",
+   "url": "https://github.com/openai/openai-cookbook/commit/3e4ad91342e3c558d0156b7102ef1695cc6bfc82",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-23T05:02:52Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "Building Guardrails with GPT-Live (#3535)",
+   "url": "https://github.com/openai/openai-cookbook/commit/726ed92500a611a6f6a683438fb327e153d85102",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-23T02:57:22Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "How we got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-22T19:20:00Z",
+   "estratto": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers."
+  },
+  {
+   "titolo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-22T19:00:00Z",
+   "estratto": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  },
+  {
+   "titolo": "AI agents for CRM: What they do and how to use them",
+   "url": "https://blog.hubspot.com/marketing/ai-agents-for-crm",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-22T13:30:01Z",
+   "estratto": "According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment. With the steady rise of marketing automation , there’s also a shift toward deploying AI agents in CRMs."
+  },
   {
    "titolo": "AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)",
    "url": "https://ahrefs.com/blog/ai-shopping/",
@@ -8,6 +48,14 @@
    "tipo": "marketing",
    "data": "2026-12-22T12:40:08Z",
    "estratto": "When we asked that exact question in five AI assistants, logged out from the US, all five named Sony first. After Sony, the lists split. ChatGPT and AI Overviews each named six brands, while Gemini named 11. Only Gemini mentioned …"
+  },
+  {
+   "titolo": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-22T12:00:00Z",
+   "estratto": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
   },
   {
    "titolo": "Building an App With AI in 2027: The A-to-Z Guide",
@@ -32,6 +80,14 @@
    "tipo": "ai",
    "data": "2026-12-22T02:13:08Z",
    "estratto": ""
+  },
+  {
+   "titolo": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-22T00:00:00Z",
+   "estratto": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
   },
   {
    "titolo": "Replay agent evaluation results offline and verify them against the s…",
@@ -424,62 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-15T15:00:00Z",
    "estratto": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
-  },
-  {
-   "titolo": "3 things we learned from 60 million AI interactions",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-15T14:00:00Z",
-   "estratto": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
-  },
-  {
-   "titolo": "Creating AI Quality Review Agents for Better Results With Less Effort",
-   "url": "https://www.socialmediaexaminer.com/creating-ai-quality-review-agents-for-better-results-with-less-effort/",
-   "fonte": "Social Media Examiner",
-   "tipo": "marketing",
-   "data": "2026-12-15T11:00:00Z",
-   "estratto": "Are you spending more time reviewing and fixing AI output than you saved by automating the work? Wondering how to set up a quality review agent that checks your other agents’ work against your standards before it ever reaches you? ​In this article, you’ll discover how to build a…"
-  },
-  {
-   "titolo": "Content Strategy Tip, Instagram Formats for 2027, and Industry News",
-   "url": "https://www.socialmediaexaminer.com/content-strategy-tip-instagram-formats-for-2027-and-industry-news/",
-   "fonte": "Social Media Examiner",
-   "tipo": "marketing",
-   "data": "2026-12-15T10:30:00Z",
-   "estratto": "Our Christmas gift to you: an extra $100 off the best Social Media Marketing World tickets, through Friday only. Unwrap my $100 off → Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch up in minutes and go into the rest of the…"
-  },
-  {
-   "titolo": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-15T08:00:00Z",
-   "estratto": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
-  },
-  {
-   "titolo": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-15T06:00:00Z",
-   "estratto": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
-  },
-  {
-   "titolo": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-14T20:00:00Z",
-   "estratto": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-  },
-  {
-   "titolo": "Meet Skydive",
-   "url": "https://openai.com/index/meet-skydive",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-14T18:00:00Z",
-   "estratto": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
   }
  ]
 }
