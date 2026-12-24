@@ -1,6 +1,54 @@
 {
- "aggiornato": "2026-12-23T13:00:23Z",
+ "aggiornato": "2026-12-24T13:08:19Z",
  "voci": [
+  {
+   "titolo": "Check the ChatGPT usage budget starter ZIP and demo in weekly CI (#3672)",
+   "url": "https://github.com/openai/openai-cookbook/commit/54b2e888543b0e730a3aa5840905d57c65da9750",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-24T12:22:47Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "Retire the archived GPT-5 Prompt Optimizer from the active Cookbook (…",
+   "url": "https://github.com/openai/openai-cookbook/commit/d4646d0a6466a695ef773f44d25719c851e27f27",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-24T12:08:18Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "The New LinkedIn: Getting Seen, Building Trust, and Turning Attention Into Business",
+   "url": "https://www.socialmediaexaminer.com/the-new-linkedin-getting-seen-building-trust-and-turning-attention-into-business/",
+   "fonte": "Social Media Examiner",
+   "tipo": "marketing",
+   "data": "2026-12-24T11:00:00Z",
+   "estratto": "Wondering how LinkedIn’s verification badges and new feed changes affect who sees your posts? Want to know what kind of LinkedIn content gets reposted, saved, and brings in new clients? ​In this article, you’ll discover how to get verified on LinkedIn, stay visible in the new…"
+  },
+  {
+   "titolo": "Meta Muse Comment Prompt, AI Quality Review Agents, and Industry News",
+   "url": "https://www.socialmediaexaminer.com/meta-muse-comment-prompt-ai-quality-review-agents-and-industry-news/",
+   "fonte": "Social Media Examiner",
+   "tipo": "marketing",
+   "data": "2026-12-24T10:30:00Z",
+   "estratto": "Can’t travel in April? Virtual Tickets include AI Business World plus the full Social Media Marketing World program. Show me Virtual Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you…"
+  },
+  {
+   "titolo": "How campaign management improves marketing ROI",
+   "url": "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-24T01:35:02Z",
+   "estratto": "When leadership asks which marketing campaigns deserve more funding, marketers need to account for more than clicks and leads. They need to know what each campaign costs and what it contributes to the business. Campaign management helps improve marketing ROI by connecting…"
+  },
+  {
+   "titolo": "Streamline marketing operations workflows in HubSpot",
+   "url": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-24T01:15:01Z",
+   "estratto": "Repeatable workflows are what make marketing campaigns run reliably. Without them, campaign requests arrive in Slack threads, assets sit in shared drives, and leads reach sales without the context needed to follow up."
+  },
   {
    "titolo": "Clarify the title of the GPT-Live guardrails cookbook (#3588)",
    "url": "https://github.com/openai/openai-cookbook/commit/3e4ad91342e3c558d0156b7102ef1695cc6bfc82",
@@ -16,6 +64,22 @@
    "tipo": "ai",
    "data": "2026-12-23T02:57:22Z",
    "estratto": ""
+  },
+  {
+   "titolo": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-23T00:00:00Z",
+   "estratto": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+  },
+  {
+   "titolo": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "fonte": "OpenAI News",
+   "tipo": "ai",
+   "data": "2026-12-23T00:00:00Z",
+   "estratto": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
   },
   {
    "titolo": "How we got Gemini back to the frontier",
@@ -416,70 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-15T18:39:55Z",
    "estratto": ""
-  },
-  {
-   "titolo": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-15T18:00:00Z",
-   "estratto": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-  },
-  {
-   "titolo": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-15T18:00:00Z",
-   "estratto": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-  },
-  {
-   "titolo": "A more helpful creative agent in Google Flow",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-15T18:00:00Z",
-   "estratto": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
-  },
-  {
-   "titolo": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-15T17:30:00Z",
-   "estratto": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
-  },
-  {
-   "titolo": "Why AEO requires a holistic marketing approach",
-   "url": "https://blog.hubspot.com/marketing/who-owns-aeo",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-15T15:15:02Z",
-   "estratto": "A content team can publish the most helpful, well-optimized article about a product, but that doesn’t mean the brand will appear when someone asks ChatGPT or another answer engine for a recommendation. And that’s exactly why AEO requires a holistic marketing approach."
-  },
-  {
-   "titolo": "LLM citation volatility: What it tells marketers",
-   "url": "https://blog.hubspot.com/marketing/llm-citation-volatility",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-15T15:05:02Z",
-   "estratto": "LLM citation volatility occurs when answer engines cite different sources for the same question, even when the answer remains largely unchanged. For marketers tracking their brand’s visibility in answer engines, this raises an important question: Does losing a citation mean…"
-  },
-  {
-   "titolo": "SMS marketing software compared: 9 tools for 2027",
-   "url": "https://blog.hubspot.com/marketing/sms-marketing-software",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-15T15:00:05Z",
-   "estratto": "SMS (short message service) marketing has been around since the early 2000s, and the tools available have grown considerably since. The right SMS marketing software depends on audience, channel mix, and the customer data available to personalize messages."
-  },
-  {
-   "titolo": "How scientists really use AI, according to new data",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-15T15:00:00Z",
-   "estratto": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
   }
  ]
 }
