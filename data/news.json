@@ -1,6 +1,22 @@
 {
- "aggiornato": "2026-12-24T13:08:19Z",
+ "aggiornato": "2026-12-25T12:58:31Z",
  "voci": [
+  {
+   "titolo": "Keep commerce tracing configuration run-local (#2987)",
+   "url": "https://github.com/openai/openai-cookbook/commit/f52a3f84f1d1eea9ff91bf516154be967fbd3de3",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-25T07:19:21Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "Reject invalid realtime bootstrap tool mocks (#3011)",
+   "url": "https://github.com/openai/openai-cookbook/commit/b5f89e98e710388c60a0d2c1cfcf2b7e1ba1db3c",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-25T07:19:11Z",
+   "estratto": ""
+  },
   {
    "titolo": "Check the ChatGPT usage budget starter ZIP and demo in weekly CI (#3672)",
    "url": "https://github.com/openai/openai-cookbook/commit/54b2e888543b0e730a3aa5840905d57c65da9750",
@@ -464,22 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-16T00:00:00Z",
    "estratto": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-  },
-  {
-   "titolo": "Gemini Decision 2: A frontier decision model",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-15T21:00:00Z",
-   "estratto": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks."
-  },
-  {
-   "titolo": "docs: update PR review notebooks and require claude-agent-sdk 0.2.192…",
-   "url": "https://github.com/anthropics/claude-cookbooks/commit/6456e20168a6041444f863c702f8b742497b27a1",
-   "fonte": "Claude cookbooks (GitHub)",
-   "tipo": "ai",
-   "data": "2026-12-15T18:39:55Z",
-   "estratto": ""
   }
  ]
 }
