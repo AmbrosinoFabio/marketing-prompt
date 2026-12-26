@@ -1,6 +1,22 @@
 {
- "aggiornato": "2026-12-25T12:58:31Z",
+ "aggiornato": "2026-12-26T12:20:50Z",
  "voci": [
+  {
+   "titolo": "Test image eval CSV fields that appear only in the middle row (#3748)",
+   "url": "https://github.com/openai/openai-cookbook/commit/451420c3bdca32503c75d466e152e54a048f29a4",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-26T00:08:40Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "Prevent 64-stream audio drift from repeated trace redaction setup (#3…",
+   "url": "https://github.com/openai/openai-cookbook/commit/26b29b6c7bccd9ace6b8e9031e81a94020c66d0e",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-26T00:08:22Z",
+   "estratto": ""
+  },
   {
    "titolo": "Keep commerce tracing configuration run-local (#2987)",
    "url": "https://github.com/openai/openai-cookbook/commit/f52a3f84f1d1eea9ff91bf516154be967fbd3de3",
@@ -464,22 +480,6 @@
    "tipo": "marketing",
    "data": "2026-12-16T15:05:02Z",
    "estratto": "Agents are now a normal part of the modern marketing landscape: HubSpot’s State of AI in Marketing Report found that 86% of marketers say their departments use AI agents. In fact, 76% of those teams have seen agent use rise in the past six months."
-  },
-  {
-   "titolo": "How Deutsche Telekom turns conversation into connection",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-16T00:00:00Z",
-   "estratto": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-  },
-  {
-   "titolo": "How Brex is testing Daybreak to speed up security reviews",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-16T00:00:00Z",
-   "estratto": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
   }
  ]
 }
