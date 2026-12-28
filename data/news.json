@@ -1,6 +1,38 @@
 {
- "aggiornato": "2026-12-27T12:34:38Z",
+ "aggiornato": "2026-12-28T15:27:05Z",
  "voci": [
+  {
+   "titolo": "How to build AI agents without coding",
+   "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-28T14:10:02Z",
+   "estratto": "If building an AI agent sounds like something only a developer does, I get it. The phrase brings to mind code editors and API keys, not content calendars and support tickets."
+  },
+  {
+   "titolo": "7 email automation workflows to set up in HubSpot",
+   "url": "https://blog.hubspot.com/marketing/email-automation-workflows",
+   "fonte": "HubSpot Marketing Blog",
+   "tipo": "marketing",
+   "data": "2026-12-28T13:50:01Z",
+   "estratto": "Follow-up slips when it depends on someone remembering. A lead fills out a form on Friday, a rep plans to reach out on Monday, and by Wednesday the moment has passed."
+  },
+  {
+   "titolo": "Document how to keep Cookbook file links working after moves and dele…",
+   "url": "https://github.com/openai/openai-cookbook/commit/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-28T09:00:10Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "Restore the trace-driven agent improvement loop and keep the prompt c…",
+   "url": "https://github.com/openai/openai-cookbook/commit/ef22d25d33ead9d3b8e26a694097da9db697efc4",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-28T08:47:05Z",
+   "estratto": ""
+  },
   {
    "titolo": "Migrate 41 Python requirements files to locked uv projects and retire…",
    "url": "https://github.com/openai/openai-cookbook/commit/6e7499e32bd0be2b7b37d9f884ad5c7f081853e1",
@@ -448,38 +480,6 @@
    "tipo": "marketing",
    "data": "2026-12-17T10:30:00Z",
    "estratto": "General Access includes all of AI Business World, and through tomorrow it’s $750 off with this week’s extra $100. Save $750 on tickets → Friday is almost here! Before you unplug, here’s one last round of insights and updates. Whether you read them now or save them for later, you…"
-  },
-  {
-   "titolo": "PerfectTed is making AI everyone’s advantage",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-17T00:00:00Z",
-   "estratto": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-  },
-  {
-   "titolo": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-16T20:00:00Z",
-   "estratto": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
-  },
-  {
-   "titolo": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "fonte": "Google Gemini",
-   "tipo": "ai",
-   "data": "2026-12-16T16:00:00Z",
-   "estratto": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
-  },
-  {
-   "titolo": "Why your brand is invisible in AI-generated answers",
-   "url": "https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers",
-   "fonte": "HubSpot Marketing Blog",
-   "tipo": "marketing",
-   "data": "2026-12-16T15:15:02Z",
-   "estratto": "A buyer asks ChatGPT to recommend the best tool in your category. The answer names three of your competitors. Your brand isn’t one of them, and most teams have no way to see that it happened."
   }
  ]
 }
