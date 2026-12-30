@@ -1,6 +1,30 @@
 {
- "aggiornato": "2026-12-29T14:28:14Z",
+ "aggiornato": "2026-12-30T13:35:21Z",
  "voci": [
+  {
+   "titolo": "Keep dependency files on GitHub and fix Cookbook setup instructions (…",
+   "url": "https://github.com/openai/openai-cookbook/commit/c6dd79e761bb205199be524ae3247336d445f2f8",
+   "fonte": "OpenAI cookbook (GitHub)",
+   "tipo": "ai",
+   "data": "2026-12-29T19:23:00Z",
+   "estratto": ""
+  },
+  {
+   "titolo": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-29T15:00:00Z",
+   "estratto": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+  },
+  {
+   "titolo": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "fonte": "Google Gemini",
+   "tipo": "ai",
+   "data": "2026-12-29T15:00:00Z",
+   "estratto": "Here are Google’s latest AI updates from December 2026"
+  },
   {
    "titolo": "How audience segmentation improves campaign results",
    "url": "https://blog.hubspot.com/marketing/audience-segmentation-campaign-performance",
@@ -48,6 +72,14 @@
    "tipo": "ai",
    "data": "2026-12-29T08:40:22Z",
    "estratto": ""
+  },
+  {
+   "titolo": "How to Make Every Click Count with Search Experience Optimization",
+   "url": "https://moz.com/blog/search-experience-optimization-and-seo",
+   "fonte": "Moz Blog",
+   "tipo": "marketing",
+   "data": "2026-12-29T08:00:00Z",
+   "estratto": "Go beyond rankings with Search Experience Optimization (SXO). Learn how to use user behavior data to improve clicks, engagement, and conversions."
   },
   {
    "titolo": "6 ways to stick to your 2027 resolutions with Search",
@@ -448,38 +480,6 @@
    "tipo": "ai",
    "data": "2026-12-18T00:00:00Z",
    "estratto": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-  },
-  {
-   "titolo": "Guard document review outputs and test the local batch flow (#3497)",
-   "url": "https://github.com/openai/openai-cookbook/commit/e072c7cf5ba84d0a63ca509ecb797e194715c4e9",
-   "fonte": "OpenAI cookbook (GitHub)",
-   "tipo": "ai",
-   "data": "2026-12-17T21:54:50Z",
-   "estratto": ""
-  },
-  {
-   "titolo": "Check for a completed agent turn in the Daytona sandbox example (#3500)",
-   "url": "https://github.com/openai/openai-cookbook/commit/a922c0f59acb36357e4007bd21e25c7b950f8244",
-   "fonte": "OpenAI cookbook (GitHub)",
-   "tipo": "ai",
-   "data": "2026-12-17T21:30:44Z",
-   "estratto": ""
-  },
-  {
-   "titolo": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
-   "fonte": "OpenAI News",
-   "tipo": "ai",
-   "data": "2026-12-17T17:00:00Z",
-   "estratto": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
-  },
-  {
-   "titolo": "Introducing EmbeddingGemma for Biomedicine",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "fonte": "Google AI Blog",
-   "tipo": "ai",
-   "data": "2026-12-17T17:00:00Z",
-   "estratto": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
   }
  ]
 }
